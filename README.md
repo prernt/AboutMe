@@ -12,7 +12,7 @@ I'm a Data Engineer with 4+ years of production experience in fintech and financ
 
 **Research meets Engineering:** Bridging academic rigour (Springer-published, M.Sc. thesis deployed as a live ML platform) with the pragmatism of shipping production systems
 
-**Continuous Learning:** Staying current with the modern data stack — dbt, Spark, cloud-native tooling, and beyond
+**Continuous Learning:** Staying current with the modern data stack - dbt, Spark, cloud-native tooling, and beyond
 
 ---
 
@@ -73,7 +73,7 @@ Real-time ETL pipelines handling card transaction data at scale
 
 RabbitMQ-based event-driven architectures
 
-### 🏦 Enterprise Technology (TCS — Morgan Stanley)
+### 🏦 Enterprise Technology (TCS - Morgan Stanley)
 Goals Planning System platform development
 
 Data pipeline work supporting wealth management use cases
@@ -99,7 +99,7 @@ Airflow-orchestrated ingestion with Docker and Grafana observability
 
 ## 🌟 Current Focus
 
-🔬 AWS cloud deployments — event-driven architectures with S3, Lambda, EC2, and GitHub Actions CI/CD
+🔬 AWS cloud deployments - event-driven architectures with S3, Lambda, EC2, and GitHub Actions CI/CD
 
 📊 Advanced data quality frameworks and pipeline observability
 
@@ -114,12 +114,12 @@ Airflow-orchestrated ingestion with Docker and Grafana observability
 ## 🗞️ Publications & Projects
 
 **Predicting Performance, Risking Fairness: The Ethical Dilemma of Educational Analytics**
-*ICL 2025 — Springer* | Co-authored with Stefania Zourlidou and Frank Hopfgartner
+*ICL 2025 - Springer* | Co-authored with Stefania Zourlidou and Frank Hopfgartner
 
-**CurveQC** — Deployed M.Sc. thesis: an ML platform for biological growth-curve quality assessment
+**CurveQC** - Deployed M.Sc. thesis: an ML platform for biological growth-curve quality assessment
 🔗 [curveqc.streamlit.app](https://curveqc.streamlit.app)
 
-**Industrial AI Hackathon (Italy)** — 🥇 Winner with a forecasting model exceeding 90% accuracy
+**Industrial AI Hackathon (Italy)** - 🥇 Winner with a forecasting model exceeding 90% accuracy
 
 ---
 
